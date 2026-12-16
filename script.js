@@ -1,7 +1,10 @@
-function updateClock(){
-    const clock =document.getElementById("clock");
+function updateclock()
+{
+    const clock = document.getElementById("clock");
     if(clock)
-        clock.textContent=new Data().toLocaleTimeString();
+    clock.textContent = new Date().toLocaleTimeString();
 }
-updateClock();
-getIntervel(updateClock,1000);
+
+updateclock();
+
+setInterval(updateclock, 1000);

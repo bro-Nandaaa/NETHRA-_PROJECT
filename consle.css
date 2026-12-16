@@ -1,0 +1,10 @@
+/* Controls the spacing around the dashboard content */ 
+  
+.page { 
+    padding: 35px 5%; 
+} 
+  
+/* Common paragraph colour inside the main page */ 
+.page p { 
+    color: #91a8c5; 
+}
